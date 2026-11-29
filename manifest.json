@@ -1,0 +1,11 @@
+{
+  "name": "Caminho da Fé",
+  "short_name": "Caminho da Fé",
+  "description": "Caminho da Fé — Aventura & RPG de escolhas, fé e superação.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+}
